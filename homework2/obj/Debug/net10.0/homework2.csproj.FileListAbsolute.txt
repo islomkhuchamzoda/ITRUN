@@ -1,0 +1,14 @@
+C:\Users\islom088\ITRunHW\ITRUN\homework2\bin\Debug\net10.0\homework2.exe
+C:\Users\islom088\ITRunHW\ITRUN\homework2\bin\Debug\net10.0\homework2.deps.json
+C:\Users\islom088\ITRunHW\ITRUN\homework2\bin\Debug\net10.0\homework2.runtimeconfig.json
+C:\Users\islom088\ITRunHW\ITRUN\homework2\bin\Debug\net10.0\homework2.dll
+C:\Users\islom088\ITRunHW\ITRUN\homework2\bin\Debug\net10.0\homework2.pdb
+C:\Users\islom088\ITRunHW\ITRUN\homework2\obj\Debug\net10.0\homework2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\islom088\ITRunHW\ITRUN\homework2\obj\Debug\net10.0\homework2.AssemblyInfoInputs.cache
+C:\Users\islom088\ITRunHW\ITRUN\homework2\obj\Debug\net10.0\homework2.AssemblyInfo.cs
+C:\Users\islom088\ITRunHW\ITRUN\homework2\obj\Debug\net10.0\homework2.csproj.CoreCompileInputs.cache
+C:\Users\islom088\ITRunHW\ITRUN\homework2\obj\Debug\net10.0\homework2.dll
+C:\Users\islom088\ITRunHW\ITRUN\homework2\obj\Debug\net10.0\refint\homework2.dll
+C:\Users\islom088\ITRunHW\ITRUN\homework2\obj\Debug\net10.0\homework2.pdb
+C:\Users\islom088\ITRunHW\ITRUN\homework2\obj\Debug\net10.0\homework2.genruntimeconfig.cache
+C:\Users\islom088\ITRunHW\ITRUN\homework2\obj\Debug\net10.0\ref\homework2.dll

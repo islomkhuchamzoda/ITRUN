@@ -1,0 +1,14 @@
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\bin\Debug\net10.0\ATMTask.exe
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\bin\Debug\net10.0\ATMTask.deps.json
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\bin\Debug\net10.0\ATMTask.runtimeconfig.json
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\bin\Debug\net10.0\ATMTask.dll
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\bin\Debug\net10.0\ATMTask.pdb
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\obj\Debug\net10.0\ATMTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\obj\Debug\net10.0\ATMTask.AssemblyInfoInputs.cache
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\obj\Debug\net10.0\ATMTask.AssemblyInfo.cs
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\obj\Debug\net10.0\ATMTask.csproj.CoreCompileInputs.cache
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\obj\Debug\net10.0\ATMTask.dll
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\obj\Debug\net10.0\refint\ATMTask.dll
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\obj\Debug\net10.0\ATMTask.pdb
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\obj\Debug\net10.0\ATMTask.genruntimeconfig.cache
+C:\Users\islom088\ITRunHW\ITRUN\ATMTask\obj\Debug\net10.0\ref\ATMTask.dll
